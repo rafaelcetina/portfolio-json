@@ -2,8 +2,8 @@
 FROM node:lts-alpine AS node-builder
 WORKDIR /app
 COPY . .
-RUN npm install -g pnpm
-RUN pnpm install
+RUN npm install -g pnpm@10.8.0
+RUN pnpm install --frozen-lockfile
 RUN pnpm run build
 
 
