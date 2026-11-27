@@ -1,5 +1,5 @@
-# pnpm 11+ (incluye pnpm 12): aprueba explícitamente los scripts de build
-# necesarios para Astro. pnpm 10 lee la misma lista desde package.json.
+# Aprueba explícitamente los scripts de build necesarios para Astro.
+# pnpm 10 usa `onlyBuiltDependencies`; pnpm 11+ usa `allowBuilds`.
 onlyBuiltDependencies:
   - esbuild
   - sharp
