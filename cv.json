@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Rodolfo Rafael Dzul Cetina",
-    "label": "Full Stack Developer con más de 10 años de experiencia",
+    "label": "Líder de ingeniería | Desarrollador Full Stack Senior",
     "image": "/me.webp",
-    "email": "rafaelcetina07@gmail.com",
-    "phone": "+52 9902323435",
-    "url": "https://rafaelcetina.vercel.app",
-    "summary": "+10 años de experiencia como Desarrollador Web. Vivo en Mérida, Yucatán. He trabajado en diferentes entornos: desde acelerar el desarrollo de PyMEs hasta liderando equipos de empresas multinacionales.",
+    "email": "rafael.cetina@hotmail.com",
+    "phone": "+52 990 232 3435",
+    "url": "https://rafaelcetina.com",
+    "summary": "Líder de ingeniería y desarrollador full stack con más de 10 años construyendo plataformas distribuidas y nativas en la nube con TypeScript, Go y AWS. He liderado equipos de hasta 16 ingenieros en plataformas con más de 90,000 socios. Actualmente impulso un SDLC nativo con IA basado en desarrollo guiado por especificaciones, que redujo los ciclos de revisión de código en 80% y mejoró la calidad de las funcionalidades.",
     "location": {
       "address": "",
       "postalCode": "97314",
@@ -20,7 +20,6 @@
         "username": "rafaelcetina",
         "url": "https://linkedin.com/in/rafaelcetina"
       },
-
       {
         "network": "GitHub",
         "username": "rafaelcetina",
@@ -30,59 +29,84 @@
   },
   "work": [
     {
-      "name": "Clubhub",
+      "name": "ClubHub",
       "position": "Tech Lead Manager",
       "url": "https://clubhub.ai/",
       "startDate": "2026-10-01",
       "endDate": null,
-      "summary": "Lidero el equipo de ingeniería y la dirección técnica de la plataforma de membresías: definición de arquitectura, planificación de entregas y desarrollo del equipo.",
+      "summary": "Lidero un equipo de 10 ingenieros senior y soy responsable de la dirección técnica de la plataforma de membresías: arquitectura, planificación de entregas y desarrollo del equipo. Impulso un SDLC nativo con IA basado en desarrollo guiado por especificaciones, usando Claude, Cursor y Grok, con el que redujimos los ciclos de revisión de código en 80%. Soy responsable de la arquitectura de una plataforma construida con SvelteKit, microservicios en Go, GraphQL Federation (Apollo Router) y Kubernetes en AWS, que procesa ~2,000 transacciones al mes. Lideré la migración a una solución de firma electrónica autohospedada y compatible con NOM-151, construí la plataforma de captación de leads (~500 leads) y rediseñé el pipeline de reportes con Go, AWS Step Functions, Athena y Metabase, ahorrando ~20 horas semanales de reportes manuales. Realizo evaluaciones semestrales de desempeño, planes de carrera y mentoría técnica.",
       "highlights": [
-        "Liderazgo de equipo y dirección técnica",
-        "Definición de arquitectura y priorización"
+        "Dirección técnica y arquitectura para más de 90,000 socios",
+        "SDLC nativo con IA y desarrollo guiado por especificaciones",
+        "SvelteKit, microservicios en Go, GraphQL Federation y Kubernetes en AWS",
+        "Firma electrónica NOM-151, captación de leads y pipeline de reportes"
       ]
     },
     {
-      "name": "Clubhub",
+      "name": "ClubHub",
       "position": "Tech Lead",
       "url": "https://clubhub.ai/",
       "startDate": "2026-01-01",
       "endDate": "2026-10-01",
-      "summary": "Definí la arquitectura y lideré la implementación técnica de una plataforma de venta de suscripciones, con integración a Zoho CRM.",
+      "summary": "Definí la arquitectura y lideré la implementación de una plataforma de venta de suscripciones integrada con Zoho CRM, llevando el negocio de su primer socio a ~50 socios. Es utilizada por 25 vendedores que cierran ~20 ventas al mes.",
       "highlights": [
-        "Plataforma de venta de suscripciones",
-        "Integración con Zoho CRM"
+        "Plataforma de venta de suscripciones integrada con Zoho CRM",
+        "Crecimiento del primer socio a ~50 socios",
+        "25 vendedores cerrando ~20 ventas al mes"
       ]
     },
     {
-      "name": "Clubhub",
+      "name": "ClubHub",
       "position": "Software Developer",
       "url": "https://clubhub.ai/",
       "startDate": "2025-03-01",
       "endDate": "2026-01-01",
-      "summary": "Participé en el desarrollo del sitio de reservas para socios del club vacacional y diseñé e implementé una plataforma web para la gestión operativa del club. El stack incluye SvelteKit, TypeScript y Tailwind CSS, con integración de servicios de AWS como Lambda, S3, DynamoDB y GraphQL.",
+      "summary": "Diseñé y construí la plataforma de gestión operativa del club con SvelteKit, TypeScript y Tailwind CSS, integrada con AWS Lambda, S3, DynamoDB y GraphQL. Contribuí al sitio de reservas de los socios.",
       "highlights": [
-        "Sitio de reservas para socios",
-        "Plataforma de gestión operativa",
-        "Integración con servicios de AWS"
+        "Plataforma de gestión operativa del club",
+        "SvelteKit, TypeScript y Tailwind CSS",
+        "AWS Lambda, S3, DynamoDB y GraphQL"
       ]
     },
     {
       "name": "The Palace Company",
-      "position": "Technical Lead Frontend",
+      "position": "Technical Lead",
       "url": "https://thepalacecompany.com/",
-      "startDate": "2021-05-01",
-      "endDate": null,
-      "summary": "Lidero técnicamente un equipo de desarrollo de producto, mantenemos y migramos una arquitectura monolítica a otra más flexible y optimizada. Fomento buenas prácticas y mejoras en la cultura de rendimiento, además de la entrega rápida de valor a los usuarios.",
-      "highlights": ["Started the company"]
+      "startDate": "2023-01-01",
+      "endDate": "2024-12-01",
+      "summary": "Lideré un equipo de ingeniería de producto de 16 personas que entregó una Plataforma Unificada de Reservas sobre una arquitectura de micro frontends (Vue 3, Vue 2, React) y un backend serverless orientado a eventos en AWS (Lambda, SNS, SQS, EventBridge, DynamoDB, RDS, S3). Construí un motor de reglas unificado como paquete NPM compartido en TypeScript/Node.js, reutilizado en los sistemas de la empresa. Gestioné CI/CD con GitHub Actions e infraestructura como código con Terraform. Lideré el proceso de contratación de principio a fin: entrevistas técnicas, pruebas en DevSkiller y TestGorilla, y decisiones de contratación. Realicé evaluaciones formales de desempeño y mentoría del equipo.",
+      "highlights": [
+        "Plataforma Unificada de Reservas para más de 90,000 socios",
+        "Micro frontends y backend serverless orientado a eventos en AWS",
+        "CI/CD con GitHub Actions y Terraform",
+        "Contratación, evaluaciones de desempeño y mentoría"
+      ]
     },
     {
-      "name": "General Datacomm de México",
+      "name": "The Palace Company",
+      "position": "Senior Software Engineer",
+      "url": "https://thepalacecompany.com/",
+      "startDate": "2021-05-01",
+      "endDate": "2023-01-01",
+      "summary": "Líder técnico de palaceelite.com, la plataforma de autoservicio donde más de 90,000 socios gestionan sus membresías, reservas y beneficios. Líder técnico del motor de reservas público bookingsthegrandpr.moonpalace.com. Conduje la migración de una arquitectura monolítica a un diseño modular más mantenible, con foco en rendimiento y entrega rápida.",
+      "highlights": [
+        "Líder técnico de palaceelite.com y del motor de reservas público",
+        "Migración de monolito a una arquitectura modular",
+        "Rendimiento y entrega rápida de valor"
+      ]
+    },
+    {
+      "name": "General DataComm de México",
       "position": "Senior Full Stack Developer",
       "url": "https://www.gdc-cala.com.mx/",
       "startDate": "2018-01-01",
       "endDate": "2021-05-01",
-      "summary": "Desarrollé una plataforma para admnistración de laboratorios médicos del gobierno del estado de Quintana Roo. Escalé la plataforma de control de recursos materiales en el sector salud. Colaboré con el equipo técnico para realizar el cambio de stack de desarrollo a una arquitectura moderna.",
-      "highlights": ["Started the company"]
+      "summary": "Desarrollé el módulo de Gestión de Recursos Materiales de un ERP del gobierno estatal que administraba la cadena de suministro de materiales de salud (Laravel, Vue.js). Colaboré en la migración del stack de desarrollo hacia una arquitectura más escalable, mejorando el rendimiento y la mantenibilidad.",
+      "highlights": [
+        "Módulo de Gestión de Recursos Materiales para un ERP gubernamental",
+        "Backend en Laravel y frontend en Vue.js",
+        "Migración del stack a una arquitectura escalable"
+      ]
     },
     {
       "name": "Administración Portuaria Integral de Quintana Roo",
@@ -90,8 +114,11 @@
       "url": "https://www.apiqroo.com.mx/",
       "startDate": "2016-01-01",
       "endDate": "2018-05-01",
-      "summary": "Desarrollé una plataforma para admnistración de operación portuaria para el gobierno de Quintana Roo. Desarrollé la plataforma para el control de inventario de recintos portuarios. Diseñé e implementé la plataforma para la gestión de procesos internos de la empresa.",
-      "highlights": ["Started the company"]
+      "summary": "Construí el Sistema de Operaciones Portuarias para la llegada de contenedores de carga y la recaudación de impuestos en los puertos de Cozumel e Isla Mujeres. Desarrollé plataformas de gestión de almacén, control de inventario y procesos internos para la autoridad portuaria.",
+      "highlights": [
+        "Sistema de Operaciones Portuarias para Cozumel e Isla Mujeres",
+        "Plataformas de almacén, inventario y procesos internos"
+      ]
     }
   ],
   "volunteer": [],
@@ -99,8 +126,8 @@
     {
       "institution": "Tecnológico Nacional de México, Campus Chetumal",
       "url": "http://chetumal.tecnm.mx/",
-      "area": "Ingenieria en Sistemas Computacionales",
-      "studyType": "University",
+      "area": "Ingeniería en Sistemas Computacionales",
+      "studyType": "Licenciatura",
       "startDate": "2013-05-01",
       "endDate": "2018-04-01",
       "score": "90",
@@ -115,47 +142,34 @@
     }
   ],
   "awards": [],
-  "certificates": [
-    {
-      "name": "Certificate",
-      "date": "2021-11-07",
-      "issuer": "Company",
-      "url": "https://certificate.com"
-    }
-  ],
-  "publications": [
-    {
-      "name": "Publication",
-      "publisher": "Company",
-      "releaseDate": "2014-10-01",
-      "url": "https://publication.com",
-      "summary": "Description…"
-    }
-  ],
+  "certificates": [],
+  "publications": [],
   "skills": [
     {
       "name": "HTML",
       "level": "Master",
-      "keywords": ["Desarrollo Web", "Frontend"]
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend"
+      ]
     },
     {
       "name": "CSS",
       "level": "Master",
-      "keywords": ["Desarrollo Web", "Frontend", "Diseño Responsive"]
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Diseño Responsive"
+      ]
     },
     {
       "name": "JavaScript",
       "level": "Master",
-      "keywords": ["Desarrollo Web", "Frontend", "Backend", "Fullstack"]
-    },
-    {
-      "name": "Tailwind",
-      "level": "Avanzado",
       "keywords": [
         "Desarrollo Web",
         "Frontend",
-        "CSS Framework",
-        "Diseño Responsive"
+        "Backend",
+        "Fullstack"
       ]
     },
     {
@@ -169,48 +183,65 @@
       ]
     },
     {
-      "name": "Serverless Framework",
-      "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
-    },
-    {
-      "name": "AWS Services",
-      "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
-    },
-    {
-      "name": "Micro frontends",
-      "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
-    },
-    {
-      "name": "Node",
-      "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
-    },
-    {
-      "name": "MySQL",
+      "name": "Go",
       "level": "Avanzado",
       "keywords": [
-        "Bases de Datos",
-        "SQL",
-        "Almacenamiento de Datos",
-        "Backend"
+        "Backend",
+        "Microservicios",
+        "Nube"
       ]
     },
     {
-      "name": "Git",
-      "level": "Avanzado",
-      "keywords": ["Control de Versiones", "Colaboración", "Código Fuente"]
-    },
-    {
-      "name": "GitHub",
+      "name": "PHP",
       "level": "Avanzado",
       "keywords": [
-        "Control de Versiones",
-        "Colaboración",
-        "Código Fuente",
-        "Git"
+        "Backend",
+        "Laravel"
+      ]
+    },
+    {
+      "name": "SQL",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos",
+        "Consultas"
+      ]
+    },
+    {
+      "name": "SvelteKit",
+      "level": "Avanzado",
+      "keywords": [
+        "Frontend",
+        "SSR",
+        "Svelte"
+      ]
+    },
+    {
+      "name": "Svelte 5",
+      "level": "Avanzado",
+      "keywords": [
+        "Frontend",
+        "Svelte"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "JavaScript Library",
+        "UI"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "React",
+        "UI"
       ]
     },
     {
@@ -225,43 +256,265 @@
       ]
     },
     {
-      "name": "React",
+      "name": "Astro",
       "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Frontend", "JavaScript Library", "UI"]
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Generación estática"
+      ]
     },
     {
-      "name": "Nextjs",
+      "name": "Micro frontends",
       "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Frontend", "Biblioteca JavaScript", "UI"]
+      "keywords": [
+        "Frontend",
+        "Arquitectura",
+        "Vue",
+        "React"
+      ]
     },
     {
-      "name": "Svelte",
+      "name": "Tailwind",
       "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Frontend", "Biblioteca JavaScript", "UI"]
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "CSS Framework",
+        "Diseño Responsive"
+      ]
+    },
+    {
+      "name": "Node",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Backend",
+        "JavaScript",
+        "Servidor"
+      ]
+    },
+    {
+      "name": "GraphQL Federation",
+      "level": "Avanzado",
+      "keywords": [
+        "API",
+        "Apollo Router",
+        "Microservicios"
+      ]
+    },
+    {
+      "name": "REST",
+      "level": "Avanzado",
+      "keywords": [
+        "API",
+        "Backend",
+        "Desarrollo Web"
+      ]
+    },
+    {
+      "name": "Serverless Framework",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Backend",
+        "JavaScript",
+        "Servidor"
+      ]
+    },
+    {
+      "name": "Laravel",
+      "level": "Avanzado",
+      "keywords": [
+        "Backend",
+        "PHP",
+        "Desarrollo Web"
+      ]
+    },
+    {
+      "name": "Supabase",
+      "level": "Avanzado",
+      "keywords": [
+        "Backend",
+        "Bases de Datos",
+        "Serverless"
+      ]
+    },
+    {
+      "name": "AWS Services",
+      "level": "Avanzado",
+      "keywords": [
+        "Nube",
+        "Backend",
+        "Lambda",
+        "Step Functions",
+        "SNS",
+        "SQS"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "level": "Avanzado",
+      "keywords": [
+        "Nube",
+        "Contenedores",
+        "Infraestructura"
+      ]
+    },
+    {
+      "name": "Docker",
+      "level": "Avanzado",
+      "keywords": [
+        "Contenedores",
+        "Infraestructura",
+        "DevOps"
+      ]
+    },
+    {
+      "name": "Terraform",
+      "level": "Avanzado",
+      "keywords": [
+        "Infraestructura como código",
+        "Nube",
+        "DevOps"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "level": "Avanzado",
+      "keywords": [
+        "CI/CD",
+        "DevOps",
+        "Automatización"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "level": "Avanzado",
+      "keywords": [
+        "Despliegue",
+        "Frontend",
+        "Nube"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones",
+        "Colaboración",
+        "Código Fuente"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones",
+        "Colaboración",
+        "Código Fuente",
+        "Git"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos",
+        "SQL",
+        "Almacenamiento de Datos",
+        "Backend"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos",
+        "SQL",
+        "Almacenamiento de Datos",
+        "Backend"
+      ]
+    },
+    {
+      "name": "DynamoDB",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos",
+        "NoSQL",
+        "AWS",
+        "Backend"
+      ]
+    },
+    {
+      "name": "AWS Athena",
+      "level": "Avanzado",
+      "keywords": [
+        "Datos",
+        "Analítica",
+        "AWS",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Metabase",
+      "level": "Avanzado",
+      "keywords": [
+        "Datos",
+        "Analítica",
+        "Dashboards"
+      ]
+    },
+    {
+      "name": "SDLC nativo con IA",
+      "level": "Avanzado",
+      "keywords": [
+        "IA",
+        "Desarrollo guiado por especificaciones",
+        "Revisión de código"
+      ]
+    },
+    {
+      "name": "Desarrollo guiado por especificaciones",
+      "level": "Avanzado",
+      "keywords": [
+        "SDLC nativo con IA",
+        "Especificaciones",
+        "Ingeniería"
+      ]
+    },
+    {
+      "name": "Agile/Scrum",
+      "level": "Avanzado",
+      "keywords": [
+        "Agile",
+        "Scrum",
+        "Entrega"
+      ]
+    },
+    {
+      "name": "Liderazgo de equipos",
+      "level": "Avanzado",
+      "keywords": [
+        "Liderazgo",
+        "Contratación",
+        "Mentoría",
+        "Evaluaciones de desempeño"
+      ]
     }
   ],
   "languages": [
     {
       "language": "Spanish",
-      "fluency": "Native speaker"
+      "fluency": "Nativo"
     },
     {
       "language": "English",
-      "fluency": "Advanced"
+      "fluency": "Avanzado, nivel profesional de trabajo"
     }
   ],
-  "interests": [
-    {
-      "name": "Wildlife",
-      "keywords": ["Ferrets", "Unicorns"]
-    }
-  ],
-  "references": [
-    {
-      "name": "Jane Doe",
-      "reference": "Reference…"
-    }
-  ],
+  "interests": [],
+  "references": [],
   "projects": [
     {
       "name": "Talent Kin",
@@ -346,7 +599,12 @@
       "name": "rafaelcetina.dev",
       "isActive": true,
       "description": "Sitio personal con blog y portfolio",
-      "highlights": ["Astro", "Tailwind", "Vercel", "Proyecto personal"],
+      "highlights": [
+        "Astro",
+        "Tailwind",
+        "Vercel",
+        "Proyecto personal"
+      ],
       "url": "https://rafaelcetina.vercel.app",
       "github": "https://github.com/rafaelcetina/rafaelcetina.dev"
     },
