@@ -1,17 +1,24 @@
 ---
-import { basics } from "@cv";
+import type { CVData } from "@/cv-data";
+import type { Lang } from "@/cv";
 
 interface Props {
   title: string;
+  lang: Lang;
+  cv: CVData;
 }
 
-const { title } = Astro.props;
+const { title, lang, cv } = Astro.props;
+const { image, summary, url } = cv.basics;
 
-const { image, summary, url } = basics;
+const site = Astro.site ?? new URL("https://rafaelcetina.com");
+const canonical = new URL(lang === "es" ? "/es/" : "/", site).href;
+const enUrl = new URL("/", site).href;
+const esUrl = new URL("/es/", site).href;
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <title>{title}</title>
@@ -32,6 +39,10 @@ const { image, summary, url } = basics;
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={summary} />
     <meta name="twitter:image" content="" />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="es" href={esUrl} />
+    <link rel="alternate" hreflang="x-default" href={enUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
   </head>
   <body>

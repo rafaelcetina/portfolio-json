@@ -31,13 +31,38 @@
   "work": [
     {
       "name": "Clubhub",
-      "position": "Full Stack Software Engineer",
+      "position": "Tech Lead Manager",
       "url": "https://clubhub.ai/",
-      "startDate": "2025-01-04",
-      "summary": "Desarrollo una plataforma para la gestión de membresías de clubes vacacionales, incluyendo un motor de reservas y una plataforma de autogestión para los miembros. La plataforma está construida con un stack tecnológico moderno, incluyendo SvelteKit, TypeScript y Tailwind CSS. Se integra con servicios de AWS como Lambda, S3, DynamoDB y GraphQL para proporcionar una solución escalable y eficiente. Como desarrollador full stack, soy responsable de todo el ciclo de vida del desarrollo, desde el diseño e investigación hasta el despliegue en producción y la optimización del rendimiento.",      
+      "startDate": "2026-10-01",
+      "endDate": null,
+      "summary": "Lidero el equipo de ingeniería y la dirección técnica de la plataforma de membresías: definición de arquitectura, planificación de entregas y desarrollo del equipo.",
       "highlights": [
-        "Desarrollo de una plataforma de gestión de membresías",
-        "Implementación de un motor de reservas",
+        "Liderazgo de equipo y dirección técnica",
+        "Definición de arquitectura y priorización"
+      ]
+    },
+    {
+      "name": "Clubhub",
+      "position": "Tech Lead",
+      "url": "https://clubhub.ai/",
+      "startDate": "2026-01-01",
+      "endDate": "2026-10-01",
+      "summary": "Definí la arquitectura y lideré la implementación técnica de una plataforma de venta de suscripciones, con integración a Zoho CRM.",
+      "highlights": [
+        "Plataforma de venta de suscripciones",
+        "Integración con Zoho CRM"
+      ]
+    },
+    {
+      "name": "Clubhub",
+      "position": "Software Developer",
+      "url": "https://clubhub.ai/",
+      "startDate": "2025-03-01",
+      "endDate": "2026-01-01",
+      "summary": "Participé en el desarrollo del sitio de reservas para socios del club vacacional y diseñé e implementé una plataforma web para la gestión operativa del club. El stack incluye SvelteKit, TypeScript y Tailwind CSS, con integración de servicios de AWS como Lambda, S3, DynamoDB y GraphQL.",
+      "highlights": [
+        "Sitio de reservas para socios",
+        "Plataforma de gestión operativa",
         "Integración con servicios de AWS"
       ]
     },
@@ -144,6 +169,21 @@
       ]
     },
     {
+      "name": "Serverless Framework",
+      "level": "Avanzado",
+      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
+    },
+    {
+      "name": "AWS Services",
+      "level": "Avanzado",
+      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
+    },
+    {
+      "name": "Micro frontends",
+      "level": "Avanzado",
+      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
+    },
+    {
       "name": "Node",
       "level": "Avanzado",
       "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
@@ -188,6 +228,16 @@
       "name": "React",
       "level": "Avanzado",
       "keywords": ["Desarrollo Web", "Frontend", "JavaScript Library", "UI"]
+    },
+    {
+      "name": "Nextjs",
+      "level": "Avanzado",
+      "keywords": ["Desarrollo Web", "Frontend", "Biblioteca JavaScript", "UI"]
+    },
+    {
+      "name": "Svelte",
+      "level": "Avanzado",
+      "keywords": ["Desarrollo Web", "Frontend", "Biblioteca JavaScript", "UI"]
     }
   ],
   "languages": [
@@ -214,14 +264,43 @@
   ],
   "projects": [
     {
+      "name": "Talent Kin",
+      "isActive": true,
+      "description": "Plataforma con IA para gestionar ofertas de empleo y candidatos. Mi primer proyecto micro SaaS.",
+      "highlights": [
+        "SvelteKit",
+        "TypeScript",
+        "Tailwind",
+        "VPS",
+        "IA",
+        "Proyecto personal"
+      ],
+      "url": "https://talentkin.rafaelcetina.com"
+    },
+    {
+      "name": "Cars Recommender",
+      "isActive": true,
+      "description": "Sitio web para recomendar autos según las preferencias del usuario usando IA.",
+      "highlights": [
+        "Astro",
+        "Tailwind",
+        "Vercel",
+        "IA",
+        "Backend",
+        "Node.js",
+        "Proyecto personal"
+      ],
+      "url": "https://cars.rafaelcetina.com"
+    },
+    {
       "name": "palaceelite.com",
       "isActive": true,
       "description": "Sitio web para realizar reservas de socios del club vacacional Palace Elite",
       "highlights": [
-        "The Palace Company",
-        "En desarrollo",
+        "Tailwind",
         "Vue.js",
-        "Tailwind"
+        "JavaScript & TypeScript",
+        "Proyecto empresarial"
       ],
       "url": "https://palaceelite.com"
     },
@@ -230,9 +309,10 @@
       "isActive": true,
       "description": "Motor de reservas para los sitios web de los hoteles de The Palace Company",
       "highlights": [
-        "+1 millón de visitas",
-        "Multidioma",
-        "JavaScript & TypeScript"
+        "JavaScript & TypeScript",
+        "Vue.js",
+        "React",
+        "Proyecto empresarial"
       ],
       "url": "https://palaceresorts.com"
     },
@@ -240,29 +320,59 @@
       "name": "Rule Engine",
       "isActive": true,
       "description": "Motor de reglas unificado para los sistemas de The Palace Company",
-      "highlights": ["NPM Package", "TypeScript", "Node.js"],
+      "highlights": [
+        "NPM Package",
+        "TypeScript",
+        "Node.js",
+        "Proyecto empresarial"
+      ],
+      "url": "#"
+    },
+    {
+      "name": "Reservations Platform",
+      "isActive": true,
+      "description": "Plataforma unificada de reservas para The Palace Company con micro frontends",
+      "highlights": [
+        "Vue.js",
+        "TypeScript",
+        "Serverless",
+        "AWS",
+        "Micro frontends",
+        "Proyecto empresarial"
+      ],
       "url": "#"
     },
     {
       "name": "rafaelcetina.dev",
       "isActive": true,
       "description": "Sitio personal con blog y portfolio",
-      "highlights": ["Astro", "Tailwind", "Vercel"],
+      "highlights": ["Astro", "Tailwind", "Vercel", "Proyecto personal"],
       "url": "https://rafaelcetina.vercel.app",
       "github": "https://github.com/rafaelcetina/rafaelcetina.dev"
     },
     {
       "name": "Prueba Técnica Grainchain",
       "isActive": true,
-      "description": "Proyecto para realizar pruebas técnica de desarrollo web",
-      "highlights": ["Vue.js", "Algortimos", "CSS"],
+      "description": "Proyecto para realizar pruebas técnicas de desarrollo web",
+      "highlights": [
+        "Vue.js",
+        "Algoritmos",
+        "CSS",
+        "JavaScript",
+        "Proyecto personal"
+      ],
       "url": "#",
       "github": "https://github.com/rafaelcetina/test-grainchain"
     },
     {
       "name": "Barber Supabase",
       "description": "Proyecto para control de citas de una barbería realizado con Supabase",
-      "highlights": ["Backend Serverless", "Frontend Vue", "Supabase"],
+      "highlights": [
+        "Backend serverless",
+        "Frontend Vue",
+        "Supabase",
+        "Proyecto personal"
+      ],
       "url": "#"
     }
   ]

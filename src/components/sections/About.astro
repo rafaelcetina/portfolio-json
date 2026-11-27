@@ -1,11 +1,20 @@
 ---
 import Section from "../Section.astro";
 
-import { basics } from "@cv";
-const { summary } = basics;
+import type { CVData } from "@/cv-data";
+import type { Lang } from "@/cv";
+
+interface Props {
+  cv: CVData;
+  lang: Lang;
+}
+
+const { cv, lang } = Astro.props;
+const { summary } = cv.basics;
+const title = lang === "es" ? "Sobre mí 🙋🏽‍♂️" : "About me 🙋🏽‍♂️";
 ---
 
-<Section title="About me 🙋🏽‍♂️">
+<Section title={title}>
   <p>
     {summary}
   </p>

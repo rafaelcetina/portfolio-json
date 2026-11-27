@@ -31,16 +31,40 @@
   "work": [
     {
       "name": "Clubhub",
-      "position": "Full Stack Software Engineer",
+      "position": "Tech Lead Manager",
       "url": "https://clubhub.ai/",
-      "startDate": "2025-01-04",
-      "summary": "Develop an Plataform for managing vacation club memberships, including a booking engine and a self-management platform for members. The platform is built with a modern tech stack, including SvelteKit, TypeScript, and Tailwind CSS. It integrates with AWS services such as Lambda, S3, DynamoDB, and GraphQL to provide a scalable and efficient solution. As a full stack developer, I am responsible for the entire development lifecycle, from design and research to production deployment and performance optimization.",
+      "startDate": "2026-10-01",
+      "endDate": null,
+      "summary": "Lead the engineering team and the technical direction of the membership platform: architecture definition, delivery planning, and team development.",
       "highlights": [
-        "Developed a membership management platform",
-        "Implemented a booking engine",
-        "Integrated with AWS services"
+        "Engineering leadership and technical direction",
+        "Architecture definition and prioritization"
       ]
-      
+    },
+    {
+      "name": "Clubhub",
+      "position": "Tech Lead",
+      "url": "https://clubhub.ai/",
+      "startDate": "2026-01-01",
+      "endDate": "2026-10-01",
+      "summary": "Built a web platform for subscription sales. Integrated with Zoho Corporation CRM. Defined the architecture and led the technical implementation.",
+      "highlights": [
+        "Subscription sales platform",
+        "Zoho CRM integration"
+      ]
+    },
+    {
+      "name": "Clubhub",
+      "position": "Software Developer",
+      "url": "https://clubhub.ai/",
+      "startDate": "2025-03-01",
+      "endDate": "2026-01-01",
+      "summary": "Participated in the development of the vacation club members' reservation website. Designed and implemented a web platform for the club's operational management. The platform is built with SvelteKit, TypeScript and Tailwind CSS, and integrates with AWS services such as Lambda, S3, DynamoDB and GraphQL.",
+      "highlights": [
+        "Members' reservation website",
+        "Operational management platform",
+        "AWS services integration"
+      ]
     },
     {
       "name": "The Palace Company",
@@ -121,12 +145,22 @@
     {
       "name": "Tailwind",
       "level": "Advanced",
-      "keywords": []
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
     },
     {
       "name": "TypeScript",
       "level": "Advanced",
-      "keywords": []
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
     },
     {
       "name": "Serverless Framework",
@@ -151,7 +185,7 @@
     {
       "name": "MySQL",
       "level": "Advanced",
-      "keywords": []
+      "keywords": ["Databases", "SQL", "Data Storage", "Backend"]
     },
     {
       "name": "Git",
@@ -161,12 +195,18 @@
     {
       "name": "GitHub",
       "level": "Advanced",
-      "keywords": []
+      "keywords": ["Version Control", "Collaboration", "Source Code", "Git"]
     },
     {
       "name": "Vue.js",
       "level": "Advanced",
-      "keywords": []
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Vue Framework",
+        "SSR",
+        "Static Generation"
+      ]
     },
     {
       "name": "React",

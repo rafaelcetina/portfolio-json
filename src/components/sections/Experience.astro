@@ -1,43 +1,86 @@
 ---
 import Section from "../Section.astro";
 
-import { work } from "@cv";
+import type { CVData } from "@/cv-data";
+import type { Lang } from "@/cv";
+
+interface Props {
+  cv: CVData;
+  lang: Lang;
+}
+
+const { cv, lang } = Astro.props;
+const work = cv.work;
+
+type ExperienceItem = CVData["work"][number];
+const currentLabel = lang === "es" ? "Actualidad" : "Present";
+
+const months = [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec",
+];
+
+const formatDate = (date: string) => {
+  const value = new Date(date);
+  return `${months[value.getUTCMonth()]} ${value.getUTCFullYear()}`;
+};
+
+const formatYears = ({ startDate, endDate }: ExperienceItem) =>
+  `${formatDate(startDate)} - ${endDate == null ? currentLabel : formatDate(endDate)}`;
+
+// Agrupa las entradas consecutivas de una misma empresa para mostrar todos
+// sus puestos bajo un único encabezado, sin repetir el nombre ni la URL.
+const companies = work.reduce<
+  Array<{ name: string; url: string; positions: ExperienceItem[] }>
+>((groups, item) => {
+  const last = groups.at(-1);
+
+  if (last?.name === item.name && last.url === item.url) {
+    last.positions.push(item);
+  } else {
+    groups.push({ name: item.name, url: item.url, positions: [item] });
+  }
+
+  return groups;
+}, []);
 ---
 
-<Section title="Work experience 👨🏽‍💻">
+<Section title={lang === "es" ? "Experiencia laboral 👨🏽‍💻" : "Work experience 👨🏽‍💻"}>
   <ul>
     {
-      work.map(
-        ({ name, startDate, endDate, position, summary, highlights, url }) => {
-          const startYear = new Date(startDate).getFullYear();
-          const endYear =
-            endDate != null ? new Date(endDate).getFullYear() : "Actual";
-          const years = `${startYear} - ${endYear}`;
+      companies.map(({ name, url, positions }) => (
+        <li>
+          <article>
+            <h3>
+              <a href={url} title={lang === "es" ? `Ver ${name}` : `View ${name}`} target="_blank">
+                {name}
+              </a>
+            </h3>
 
-          return (
-            <li>
-              <article>
-                <header>
-                  <div>
-                    <h3>
-                      <a href={url} title={`Ver ${name}`} target="_blank">
-                        {name}
-                      </a>
-                    </h3>
-                    <h4>{position}</h4>
-                  </div>
-
-                  <time>{years}</time>
-                </header>
-
-                <footer>
-                  <p>{summary}</p>
-                </footer>
-              </article>
-            </li>
-          );
-        }
-      )
+            <ol class="roles">
+              {positions.map((position) => (
+                <li class="role">
+                  <header>
+                    <h4>{position.position}</h4>
+                    <time>{formatYears(position)}</time>
+                  </header>
+                  <p>{position.summary}</p>
+                </li>
+              ))}
+            </ol>
+          </article>
+        </li>
+      ))
     }
   </ul>
 </Section>
@@ -52,6 +95,7 @@ import { work } from "@cv";
   article h3 {
     font-weight: 500;
     color: #111;
+    margin-bottom: 4px;
   }
 
   article a {
@@ -67,22 +111,42 @@ import { work } from "@cv";
     font-weight: 400;
   }
 
+  .roles {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .role {
+    padding-top: 8px;
+  }
+
+  .role + .role {
+    border-top: 1px solid #eee;
+  }
+
   header {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    gap: 12px;
     margin-bottom: 4px;
   }
 
   time {
     color: #555;
-    font-size: 0.85rem;
-    min-width: 102px;
+    font-size: 0.78rem;
+    text-align: right;
+    white-space: nowrap;
   }
 
   @media (width <= 700px) {
+    header {
+      flex-wrap: wrap;
+    }
+
     time {
-      text-align: right;
+      white-space: normal;
     }
   }
 </style>

@@ -1,3 +1,5 @@
+export type Lang = "es" | "en";
+
 export interface CV {
   basics: Basics
   work: Array<Work>

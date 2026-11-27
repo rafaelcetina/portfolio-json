@@ -1,16 +1,26 @@
 ---
 import Section from "../Section.astro";
 
-import { education } from "@cv";
+import type { CVData } from "@/cv-data";
+import type { Lang } from "@/cv";
+
+interface Props {
+  cv: CVData;
+  lang: Lang;
+}
+
+const { cv, lang } = Astro.props;
+const { education } = cv;
+const currentLabel = lang === "es" ? "Actualidad" : "Present";
 ---
 
-<Section title="Education 📚">
+<Section title={lang === "es" ? "Educación 📚" : "Education 📚"}>
   <ul>
     {
       education.map(({ institution, startDate, endDate, area }) => {
         const startYear = new Date(startDate).getFullYear();
         const endYear =
-          endDate != null ? new Date(endDate).getFullYear() : "Actual";
+          endDate != null ? new Date(endDate).getFullYear() : currentLabel;
         const years = `${startYear} - ${endYear}`;
 
         return (

@@ -1,0 +1,48 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import About from "@/components/sections/About.astro";
+import Education from "@/components/sections/Education.astro";
+import Experience from "@/components/sections/Experience.astro";
+import Hero from "@/components/sections/Hero.astro";
+import Projects from "@/components/sections/Projects.astro";
+import Skills from "@/components/sections/Skills.astro";
+import KeyboardManager from "@/components/KeyboardManager.astro";
+
+import { cvs } from "@/cv-data";
+import type { Lang } from "@/cv";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const cv = cvs[lang];
+const { name, label } = cv.basics;
+---
+
+<Layout title={`${name} - ${label}`} lang={lang} cv={cv}>
+  <main>
+    <Hero cv={cv} lang={lang} />
+    <About cv={cv} lang={lang} />
+    <Experience cv={cv} lang={lang} />
+    <Education cv={cv} lang={lang} />
+    <Projects cv={cv} lang={lang} />
+    <Skills cv={cv} lang={lang} />
+  </main>
+
+  <KeyboardManager lang={lang} cv={cv} />
+</Layout>
+
+<style>
+  main {
+    padding: 4rem;
+    margin: auto;
+    width: 100%;
+  }
+
+  @media (width <= 700px) {
+    main {
+      padding: 2rem;
+    }
+  }
+</style>
